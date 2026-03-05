@@ -1,0 +1,79 @@
+:root {
+  --bg: #1a1c1e;
+  --panel: #2d2f31;
+  --accent: #6366f1;
+  --ok: #10b981;
+  --text: #f4f6f8;
+  --muted: #b6bcc4;
+  --border: #3b3d40;
+}
+
+.stApp {
+  background: radial-gradient(1200px 700px at 15% -10%, #24272b 0%, var(--bg) 60%);
+  color: var(--text);
+}
+
+h1, h2, h3, .studio-title {
+  font-family: "Playfair Display", "Times New Roman", serif;
+  color: var(--text);
+}
+
+div, p, label, span, button {
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.studio-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-top: 0.2rem;
+}
+
+[data-testid="stSidebar"], [data-testid="stVerticalBlock"] [data-testid="stContainer"] {
+  color: var(--text);
+}
+
+[data-testid="stHorizontalBlock"] > div {
+  min-height: 100%;
+}
+
+.preset-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+  background: linear-gradient(180deg, #33363a, #282a2d);
+  min-height: 86px;
+  margin-bottom: 8px;
+}
+
+.preset-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.preset-desc {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+button[kind="primary"] {
+  background: var(--accent);
+  border: 1px solid #8083ff;
+}
+
+button:focus {
+  outline: 3px solid #9ea1ff !important;
+  outline-offset: 1px !important;
+}
+
+[data-testid="stFileUploader"] section {
+  border-radius: 12px;
+  border: 1px dashed var(--border);
+  background-color: #25282b;
+}
+
+[data-testid="stImage"] img {
+  border-radius: 10px;
+}

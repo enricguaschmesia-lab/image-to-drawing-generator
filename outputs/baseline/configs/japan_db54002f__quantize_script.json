@@ -1,0 +1,32 @@
+{
+  "profile": "quantize_script_default_paint",
+  "input": {
+    "file_name": "japan.jpeg",
+    "relative_path": "data/japan.jpeg",
+    "sha256": "db54002f406215b8333cdabb3213aa1987b1910ccbb43bf91216a6f2c984c93d"
+  },
+  "source_script": {
+    "path": "quantize_script.py",
+    "sha256": "7d9fa006c9dc9b4e57fb425c0cd921251bab8ba09c14ab7ee7b2660c2bdf68a0"
+  },
+  "params": {
+    "STYLE": "paint",
+    "K_COLORS": 30,
+    "SEGMENTS": 1600,
+    "COMPACTNESS": 9.0,
+    "SLIC_SIGMA": 1.0,
+    "DOWNSCALE": 0.95,
+    "TV_WEIGHT": 0.15,
+    "NO_EDGES": false,
+    "EDGE_SIGMA": 2.2,
+    "EDGE_STRENGTH": 0.45,
+    "BILAT_SIGMA_COLOR": 0.12,
+    "BILAT_SIGMA_SPATIAL": 8.0,
+    "POST_MEDIAN_RADIUS": 2,
+    "RANDOM_STATE": 0
+  },
+  "output": {
+    "relative_path": "outputs/baseline/quantize_script/japan_db54002f.png",
+    "sha256": "b2e565b0aba463f69076b4c5709b04948d66dd38734e8c6be204760e6e284cf9"
+  }
+}

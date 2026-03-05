@@ -1,0 +1,34 @@
+{
+  "profile": "quantize_paint_k_auto_practical_bounds",
+  "input": {
+    "file_name": "giraffe.jpeg",
+    "relative_path": "data/giraffe.jpeg",
+    "sha256": "a9b52fb5415278da3943739eb5b41890dbd07c0927b1bb401dc62e382cfe1290"
+  },
+  "source_script": {
+    "path": "quantize_paint_k.py",
+    "sha256": "0de9291425c9eb408e8917fd736cd79c8a4c20086e7dd0d547e564f1e21790ff"
+  },
+  "params": {
+    "k": 0,
+    "segments": 1500,
+    "compactness": 8.0,
+    "bilat_color": 0.08,
+    "bilat_spatial": 3.0,
+    "median_radius": 1,
+    "no_edges": false,
+    "edge_sigma": 1.0,
+    "edge_strength": 0.9,
+    "kmin": 4,
+    "kmax": 24,
+    "kstep": 2,
+    "random_state": 0
+  },
+  "resolved": {
+    "selected_k": 20
+  },
+  "output": {
+    "relative_path": "outputs/baseline/quantize_paint_k/giraffe_a9b52fb5.png",
+    "sha256": "342edd657451cefc190a3e9fd9241f29bb17c9a28bd970cb8014cae266f47e08"
+  }
+}

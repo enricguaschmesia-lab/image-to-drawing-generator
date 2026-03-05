@@ -1,0 +1,32 @@
+{
+  "profile": "quantize_script_default_paint",
+  "input": {
+    "file_name": "vortex.jpeg",
+    "relative_path": "data/vortex.jpeg",
+    "sha256": "e1df37c91f133fbd709fb510712fbe152b894bedfaeabcf367484193cce3593e"
+  },
+  "source_script": {
+    "path": "quantize_script.py",
+    "sha256": "7d9fa006c9dc9b4e57fb425c0cd921251bab8ba09c14ab7ee7b2660c2bdf68a0"
+  },
+  "params": {
+    "STYLE": "paint",
+    "K_COLORS": 30,
+    "SEGMENTS": 1600,
+    "COMPACTNESS": 9.0,
+    "SLIC_SIGMA": 1.0,
+    "DOWNSCALE": 0.95,
+    "TV_WEIGHT": 0.15,
+    "NO_EDGES": false,
+    "EDGE_SIGMA": 2.2,
+    "EDGE_STRENGTH": 0.45,
+    "BILAT_SIGMA_COLOR": 0.12,
+    "BILAT_SIGMA_SPATIAL": 8.0,
+    "POST_MEDIAN_RADIUS": 2,
+    "RANDOM_STATE": 0
+  },
+  "output": {
+    "relative_path": "outputs/baseline/quantize_script/vortex_e1df37c9.png",
+    "sha256": "3681b20d68c5a42a508ebcda33033842a706ac0cc539ba01bd8a52a5f2212999"
+  }
+}

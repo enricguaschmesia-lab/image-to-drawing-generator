@@ -1,0 +1,32 @@
+{
+  "profile": "quantize_script_default_paint",
+  "input": {
+    "file_name": "giraffe.jpeg",
+    "relative_path": "data/giraffe.jpeg",
+    "sha256": "a9b52fb5415278da3943739eb5b41890dbd07c0927b1bb401dc62e382cfe1290"
+  },
+  "source_script": {
+    "path": "quantize_script.py",
+    "sha256": "7d9fa006c9dc9b4e57fb425c0cd921251bab8ba09c14ab7ee7b2660c2bdf68a0"
+  },
+  "params": {
+    "STYLE": "paint",
+    "K_COLORS": 30,
+    "SEGMENTS": 1600,
+    "COMPACTNESS": 9.0,
+    "SLIC_SIGMA": 1.0,
+    "DOWNSCALE": 0.95,
+    "TV_WEIGHT": 0.15,
+    "NO_EDGES": false,
+    "EDGE_SIGMA": 2.2,
+    "EDGE_STRENGTH": 0.45,
+    "BILAT_SIGMA_COLOR": 0.12,
+    "BILAT_SIGMA_SPATIAL": 8.0,
+    "POST_MEDIAN_RADIUS": 2,
+    "RANDOM_STATE": 0
+  },
+  "output": {
+    "relative_path": "outputs/baseline/quantize_script/giraffe_a9b52fb5.png",
+    "sha256": "6afecdb6f88fa99f9dbc48b8c9bf428c7b02d916ab922fb379d9c88fc0e219ca"
+  }
+}

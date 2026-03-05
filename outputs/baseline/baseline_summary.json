@@ -1,0 +1,135 @@
+{
+  "generated_at_utc": "2026-03-05T19:39:19.124516+00:00",
+  "manifest_path": "outputs/baseline/benchmark_manifest.json",
+  "image_count": 16,
+  "records": [
+    {
+      "id": "cat_c62b9355",
+      "input_file_name": "cat.png",
+      "input_sha256": "c62b9355b4ad8c1bacbc854eb6a97b6115c214cfb0fa94886b2a7989bd686fdd",
+      "quantize_script_output": "outputs/baseline/quantize_script/cat_c62b9355.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/cat_c62b9355.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "diagon_f816495b",
+      "input_file_name": "diagon.jpg",
+      "input_sha256": "f816495be3d46328033fa4b635c08e8e6781786d84a5fbac2859bbc66a5545c6",
+      "quantize_script_output": "outputs/baseline/quantize_script/diagon_f816495b.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/diagon_f816495b.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "disney_ad22f801",
+      "input_file_name": "disney.jpeg",
+      "input_sha256": "ad22f801cdadfe3166e5eb784f450260bc063d0327d7f08833f92cbc262904e0",
+      "quantize_script_output": "outputs/baseline/quantize_script/disney_ad22f801.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/disney_ad22f801.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "everest_728ec3dc",
+      "input_file_name": "everest.jpg",
+      "input_sha256": "728ec3dca73d39a51c2a13464d2fc5a1e86ebb0d20fca7a31ebf709b7e13a934",
+      "quantize_script_output": "outputs/baseline/quantize_script/everest_728ec3dc.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/everest_728ec3dc.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "faces_c8c193d1",
+      "input_file_name": "faces.JPG",
+      "input_sha256": "c8c193d1a71ed1229be9f843fa89aaa70f7c4aa21e33fd20f77c1d16fb5ba4bd",
+      "quantize_script_output": "outputs/baseline/quantize_script/faces_c8c193d1.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/faces_c8c193d1.png",
+      "quantize_paint_k_selected_k": 20
+    },
+    {
+      "id": "giraffe_a9b52fb5",
+      "input_file_name": "giraffe.jpeg",
+      "input_sha256": "a9b52fb5415278da3943739eb5b41890dbd07c0927b1bb401dc62e382cfe1290",
+      "quantize_script_output": "outputs/baseline/quantize_script/giraffe_a9b52fb5.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/giraffe_a9b52fb5.png",
+      "quantize_paint_k_selected_k": 20
+    },
+    {
+      "id": "hogwarts_9c04497e",
+      "input_file_name": "hogwarts.jpeg",
+      "input_sha256": "9c04497ee5c8f758f92d60e3ab639abb0582be4c9f8919d224a4852d6361c086",
+      "quantize_script_output": "outputs/baseline/quantize_script/hogwarts_9c04497e.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/hogwarts_9c04497e.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "japan_db54002f",
+      "input_file_name": "japan.jpeg",
+      "input_sha256": "db54002f406215b8333cdabb3213aa1987b1910ccbb43bf91216a6f2c984c93d",
+      "quantize_script_output": "outputs/baseline/quantize_script/japan_db54002f.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/japan_db54002f.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "lake_23bd9250",
+      "input_file_name": "lake.jpeg",
+      "input_sha256": "23bd9250484ab6462a5c7c377a1975271f8b392de58381a291a9e4e1b3762cc6",
+      "quantize_script_output": "outputs/baseline/quantize_script/lake_23bd9250.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/lake_23bd9250.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "lausanne_327422cb",
+      "input_file_name": "lausanne.jpg",
+      "input_sha256": "327422cb47fe536c9b5b6752ed1c286eeee4fc55c3a10c595f21d8fd92bacad6",
+      "quantize_script_output": "outputs/baseline/quantize_script/lausanne_327422cb.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/lausanne_327422cb.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "nintendo_b45a9b7f",
+      "input_file_name": "nintendo.jpg",
+      "input_sha256": "b45a9b7f2724a4a2fb97ddf2debba9a905b05dca3fdce12d3fd4fabc5580ac0f",
+      "quantize_script_output": "outputs/baseline/quantize_script/nintendo_b45a9b7f.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/nintendo_b45a9b7f.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "tiger_13adf135",
+      "input_file_name": "tiger.jpeg",
+      "input_sha256": "13adf13515588aee88627eb6ee35e3486433b1e3e2e50090e3eba8c2789407c4",
+      "quantize_script_output": "outputs/baseline/quantize_script/tiger_13adf135.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/tiger_13adf135.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "tree_27f27f8b",
+      "input_file_name": "tree.jpg",
+      "input_sha256": "27f27f8b83ead26eb9be15e3f52f7db7aac645a999d72ba2f41d8ad989cd1755",
+      "quantize_script_output": "outputs/baseline/quantize_script/tree_27f27f8b.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/tree_27f27f8b.png",
+      "quantize_paint_k_selected_k": 22
+    },
+    {
+      "id": "universal_0351dec9",
+      "input_file_name": "universal.jpeg",
+      "input_sha256": "0351dec96d5b8a820f43f18e7cd292fd9d0ec1d71b5b0cf2bfba811df6394a27",
+      "quantize_script_output": "outputs/baseline/quantize_script/universal_0351dec9.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/universal_0351dec9.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "vortex_e1df37c9",
+      "input_file_name": "vortex.jpeg",
+      "input_sha256": "e1df37c91f133fbd709fb510712fbe152b894bedfaeabcf367484193cce3593e",
+      "quantize_script_output": "outputs/baseline/quantize_script/vortex_e1df37c9.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/vortex_e1df37c9.png",
+      "quantize_paint_k_selected_k": 24
+    },
+    {
+      "id": "yoshi_1b5bf8d1",
+      "input_file_name": "yoshi.JPG",
+      "input_sha256": "1b5bf8d1a0c009666806ba171fc5a6f54c4ad5b6510cc5571c56e5d0219b35df",
+      "quantize_script_output": "outputs/baseline/quantize_script/yoshi_1b5bf8d1.png",
+      "quantize_paint_k_output": "outputs/baseline/quantize_paint_k/yoshi_1b5bf8d1.png",
+      "quantize_paint_k_selected_k": 22
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "profile": "quantize_script_default_paint",
+  "input": {
+    "file_name": "tiger.jpeg",
+    "relative_path": "data/tiger.jpeg",
+    "sha256": "13adf13515588aee88627eb6ee35e3486433b1e3e2e50090e3eba8c2789407c4"
+  },
+  "source_script": {
+    "path": "quantize_script.py",
+    "sha256": "7d9fa006c9dc9b4e57fb425c0cd921251bab8ba09c14ab7ee7b2660c2bdf68a0"
+  },
+  "params": {
+    "STYLE": "paint",
+    "K_COLORS": 30,
+    "SEGMENTS": 1600,
+    "COMPACTNESS": 9.0,
+    "SLIC_SIGMA": 1.0,
+    "DOWNSCALE": 0.95,
+    "TV_WEIGHT": 0.15,
+    "NO_EDGES": false,
+    "EDGE_SIGMA": 2.2,
+    "EDGE_STRENGTH": 0.45,
+    "BILAT_SIGMA_COLOR": 0.12,
+    "BILAT_SIGMA_SPATIAL": 8.0,
+    "POST_MEDIAN_RADIUS": 2,
+    "RANDOM_STATE": 0
+  },
+  "output": {
+    "relative_path": "outputs/baseline/quantize_script/tiger_13adf135.png",
+    "sha256": "8366697f6b7af0323734196b0a437bdbe7fd612b2f482a0ee7eb796b6bc36748"
+  }
+}

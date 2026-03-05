@@ -1,0 +1,32 @@
+{
+  "profile": "quantize_script_default_paint",
+  "input": {
+    "file_name": "nintendo.jpg",
+    "relative_path": "data/nintendo.jpg",
+    "sha256": "b45a9b7f2724a4a2fb97ddf2debba9a905b05dca3fdce12d3fd4fabc5580ac0f"
+  },
+  "source_script": {
+    "path": "quantize_script.py",
+    "sha256": "7d9fa006c9dc9b4e57fb425c0cd921251bab8ba09c14ab7ee7b2660c2bdf68a0"
+  },
+  "params": {
+    "STYLE": "paint",
+    "K_COLORS": 30,
+    "SEGMENTS": 1600,
+    "COMPACTNESS": 9.0,
+    "SLIC_SIGMA": 1.0,
+    "DOWNSCALE": 0.95,
+    "TV_WEIGHT": 0.15,
+    "NO_EDGES": false,
+    "EDGE_SIGMA": 2.2,
+    "EDGE_STRENGTH": 0.45,
+    "BILAT_SIGMA_COLOR": 0.12,
+    "BILAT_SIGMA_SPATIAL": 8.0,
+    "POST_MEDIAN_RADIUS": 2,
+    "RANDOM_STATE": 0
+  },
+  "output": {
+    "relative_path": "outputs/baseline/quantize_script/nintendo_b45a9b7f.png",
+    "sha256": "4ceaa53a1237a2b90196cb8c42ad0122e4f67c733ffd3fa3eea6c20bb9ac6750"
+  }
+}

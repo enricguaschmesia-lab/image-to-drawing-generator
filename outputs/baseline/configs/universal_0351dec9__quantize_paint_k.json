@@ -1,0 +1,34 @@
+{
+  "profile": "quantize_paint_k_auto_practical_bounds",
+  "input": {
+    "file_name": "universal.jpeg",
+    "relative_path": "data/universal.jpeg",
+    "sha256": "0351dec96d5b8a820f43f18e7cd292fd9d0ec1d71b5b0cf2bfba811df6394a27"
+  },
+  "source_script": {
+    "path": "quantize_paint_k.py",
+    "sha256": "0de9291425c9eb408e8917fd736cd79c8a4c20086e7dd0d547e564f1e21790ff"
+  },
+  "params": {
+    "k": 0,
+    "segments": 1500,
+    "compactness": 8.0,
+    "bilat_color": 0.08,
+    "bilat_spatial": 3.0,
+    "median_radius": 1,
+    "no_edges": false,
+    "edge_sigma": 1.0,
+    "edge_strength": 0.9,
+    "kmin": 4,
+    "kmax": 24,
+    "kstep": 2,
+    "random_state": 0
+  },
+  "resolved": {
+    "selected_k": 24
+  },
+  "output": {
+    "relative_path": "outputs/baseline/quantize_paint_k/universal_0351dec9.png",
+    "sha256": "73e2399799538245df9d832314e9c5ed0e688dc8e2a5bc169c4b85443c6a2920"
+  }
+}
