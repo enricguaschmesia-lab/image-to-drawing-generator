@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# AI and Planning Files
+IMPLEMENTATION_PLAN.md
+REVISED_IMPLEMENTATION_PLAN.md
+SESSION_NOTES.md
+
+# Scratch / Temporary files
+quantize_image.py
+quantize_paint_k.py
+quantize_painterly.py
+quantize_script.py
+INPUT.jpg
+OUTPUT.png
+
+# Outputs
+outputs/
+
+# IDE / Tools
+.vscode/
+.idea/

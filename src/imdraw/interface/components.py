@@ -130,15 +130,19 @@ def build_curtain_slider_html(before: np.ndarray, after: np.ndarray, height_px: 
     after_b64 = image_to_png_base64(after)
     return f"""
 <style>
+  .cmp-shell {{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }}
   .cmp-wrap {{
     position: relative;
     width: 100%;
-    max-width: 100%;
-    aspect-ratio: 16 / 10;
-    border: 1px solid #3b3d40;
-    border-radius: 12px;
+    height: {height_px}px;
+    border: none;
     overflow: hidden;
-    background: #111315;
+    background-color: transparent;
   }}
   .cmp-wrap img {{
     position: absolute;
@@ -158,34 +162,44 @@ def build_curtain_slider_html(before: np.ndarray, after: np.ndarray, height_px: 
     bottom: 0;
     left: 50%;
     width: 2px;
-    background: #6366F1;
-    box-shadow: 0 0 0 1px rgba(99,102,241,0.4);
+    background-color: #5c67ff;
+    box-shadow: 0 0 4px rgba(0,0,0,0.5);
+    z-index: 10;
+    transform: translateX(-50%);
   }}
-  .cmp-label {{
+  .cmp-divider::after {{
+    content: '';
     position: absolute;
-    top: 10px;
-    padding: 4px 8px;
-    font: 600 12px Inter, sans-serif;
-    color: #ffffff;
-    background: rgba(0,0,0,0.5);
-    border-radius: 999px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 32px;
+    height: 32px;
+    background-color: #5c67ff;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
   }}
-  .cmp-before-label {{ left: 10px; }}
-  .cmp-after-label {{ right: 10px; }}
   .cmp-range {{
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
-    margin-top: 10px;
-    accent-color: #6366F1;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    z-index: 20;
   }}
 </style>
-<div class="cmp-wrap" id="cmp-wrap">
-  <img src="data:image/png;base64,{before_b64}" alt="Before image"/>
-  <img src="data:image/png;base64,{after_b64}" class="cmp-after" id="cmp-after" alt="After image"/>
-  <div class="cmp-divider" id="cmp-divider"></div>
-  <div class="cmp-label cmp-before-label">Before</div>
-  <div class="cmp-label cmp-after-label">After</div>
+<div class="cmp-shell">
+  <div class="cmp-wrap" id="cmp-wrap">
+    <img src="data:image/png;base64,{before_b64}" alt="Before image"/>
+    <img src="data:image/png;base64,{after_b64}" class="cmp-after" id="cmp-after" alt="After image"/>
+    <div class="cmp-divider" id="cmp-divider"></div>
+    <input class="cmp-range" id="cmp-range" type="range" min="0" max="100" value="50" aria-label="Curtain comparison slider" />
+  </div>
 </div>
-<input class="cmp-range" id="cmp-range" type="range" min="0" max="100" value="50" aria-label="Curtain comparison slider" />
 <script>
   const range = document.getElementById("cmp-range");
   const after = document.getElementById("cmp-after");

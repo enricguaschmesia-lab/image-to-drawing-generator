@@ -1,79 +1,60 @@
 :root {
-  --bg: #1a1c1e;
-  --panel: #2d2f31;
-  --accent: #6366f1;
-  --ok: #10b981;
-  --text: #f4f6f8;
-  --muted: #b6bcc4;
-  --border: #3b3d40;
+  --border-color: #2c2c35;
+  --surface-color: #1a1a1f;
+  --text-secondary: #8f8f9d;
+  --radius: 8px;
 }
 
-.stApp {
-  background: radial-gradient(1200px 700px at 15% -10%, #24272b 0%, var(--bg) 60%);
-  color: var(--text);
+[data-testid="stHeader"] {
+  background: transparent;
 }
 
-h1, h2, h3, .studio-title {
-  font-family: "Playfair Display", "Times New Roman", serif;
-  color: var(--text);
+.block-container {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  max-width: 1400px;
 }
 
-div, p, label, span, button {
-  font-family: "Inter", "Segoe UI", sans-serif;
+/* App Header */
+.app-header h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+  margin-top: -1rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1rem;
 }
 
-.studio-title {
-  font-size: 1.6rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  margin-top: 0.2rem;
-}
-
-[data-testid="stSidebar"], [data-testid="stVerticalBlock"] [data-testid="stContainer"] {
-  color: var(--text);
-}
-
-[data-testid="stHorizontalBlock"] > div {
-  min-height: 100%;
-}
-
-.preset-card {
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 10px;
-  background: linear-gradient(180deg, #33363a, #282a2d);
-  min-height: 86px;
-  margin-bottom: 8px;
-}
-
-.preset-title {
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: #ffffff;
-}
-
-.preset-desc {
-  margin-top: 6px;
-  font-size: 0.8rem;
-  color: var(--muted);
-}
-
-button[kind="primary"] {
-  background: var(--accent);
-  border: 1px solid #8083ff;
-}
-
-button:focus {
-  outline: 3px solid #9ea1ff !important;
-  outline-offset: 1px !important;
-}
-
-[data-testid="stFileUploader"] section {
-  border-radius: 12px;
-  border: 1px dashed var(--border);
-  background-color: #25282b;
+/* Images */
+[data-testid="stImage"] {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  background-color: var(--surface-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 [data-testid="stImage"] img {
-  border-radius: 10px;
+  border-radius: 0;
 }
+
+/* Custom placeholder */
+.placeholder-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 600px;
+  background-color: var(--surface-color);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius);
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* Hide streamlit branding and main menu */
+footer {visibility: hidden;}
+[data-testid="stToolbar"] {visibility: hidden;}
