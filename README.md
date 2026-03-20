@@ -6,7 +6,7 @@ A high-performance computer vision pipeline and interactive web application that
 
 ## Features
 
-- **Interactive Studio UI:** A slick, modern Streamlit-based interface designed for a professional workflow. Features a built-in "curtain" slider for precise before/after comparison.
+- **Interactive Studio UI:** A Streamlit-based interface designed for a professional workflow. Features a built-in "curtain" slider for precise before/after comparison.
 - **Adaptive Color Quantization:** Employs Mini-Batch K-Means clustering in the CIELAB color space to extract a perceptually uniform color palette. Supports automatic $k$ selection via Bayesian Information Criterion (BIC).
 - **Superpixel Segmentation:** Uses Simple Linear Iterative Clustering (SLIC) to abstract the image into homogeneous regions, simulating distinct brush strokes.
 - **Edge Highlighting:** Configurable Canny and Sobel edge detection pipelines with dilation and thresholding to emphasize structure and contours.
@@ -17,13 +17,13 @@ A high-performance computer vision pipeline and interactive web application that
 
 The algorithm can be heavily parameterized to produce vastly different results. Here are examples of the built-in presets:
 
-| Original | Balanced |
+| Original | Sketch |
 |:---:|:---:|
-| <img src="outputs/examples/original.jpg" width="400"> | <img src="outputs/examples/imdraw_output_balanced.png" width="400"> |
+| <img src="outputs/examples/original.jpg" width="400"> | <img src="outputs/examples/imdraw_output_sketch.png" width="400"> |
 
-| Soft | Bold | Sketch |
+| Soft | Bold | Balanced |
 |:---:|:---:|:---:|
-| <img src="outputs/examples/imdraw_output_soft.png" width="260"> | <img src="outputs/examples/imdraw_output_bold.png" width="260"> | <img src="outputs/examples/imdraw_output_sketch.png" width="260"> |
+| <img src="outputs/examples/imdraw_output_soft.png" width="260"> | <img src="outputs/examples/imdraw_output_bold.png" width="260"> | <img src="outputs/examples/imdraw_output_balanced.png" width="260"> |
 
 
 ## Technical Pipeline Architecture
