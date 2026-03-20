@@ -45,7 +45,8 @@ INPUT.jpg
 OUTPUT.png
 
 # Outputs
-outputs/
+outputs/*
+!outputs/examples/
 
 # IDE / Tools
 .vscode/
